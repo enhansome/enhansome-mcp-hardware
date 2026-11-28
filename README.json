@@ -15,7 +15,7 @@
             "id": 964371379,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-26T17:58:58Z",
+            "last_commit": "2026-11-27T17:44:22Z",
             "open_issues": 23,
             "owner": "robotmcp",
             "repo": "ros-mcp-server",
@@ -69,7 +69,7 @@
             "open_issues": 3,
             "owner": "Adancurusul",
             "repo": "embedded-debugger-mcp",
-            "stars": 223,
+            "stars": 224,
             "topics": [
               "ai-skill",
               "arm-cortex-m",
@@ -243,7 +243,7 @@
             "open_issues": 4,
             "owner": "kukapay",
             "repo": "opcua-mcp",
-            "stars": 32,
+            "stars": 31,
             "topics": []
           },
           "first_seen": "2026-08-28T19:22:47.899Z"
@@ -285,7 +285,7 @@
             "open_issues": 0,
             "owner": "kukapay",
             "repo": "modbus-mcp",
-            "stars": 26,
+            "stars": 25,
             "topics": []
           },
           "first_seen": "2026-08-28T19:22:47.899Z"
@@ -459,7 +459,7 @@
             "open_issues": 0,
             "owner": "hsoffar",
             "repo": "saleae-logic2-mcp",
-            "stars": 4,
+            "stars": 5,
             "topics": []
           },
           "first_seen": "2026-08-28T19:22:47.899Z"
@@ -490,7 +490,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T17:23:08.551Z",
+    "last_updated": "2026-11-28T16:05:35.136Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome list of MCP servers for interacting with hardware and the physical world.",
