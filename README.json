@@ -15,7 +15,7 @@
             "id": 964371379,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T16:29:30Z",
+            "last_commit": "2026-11-29T16:37:26Z",
             "open_issues": 23,
             "owner": "robotmcp",
             "repo": "ros-mcp-server",
@@ -490,7 +490,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T16:09:08.154Z",
+    "last_updated": "2026-11-30T20:07:28.128Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome list of MCP servers for interacting with hardware and the physical world.",
@@ -499,7 +499,7 @@
       "language": null,
       "license": "Apache-2.0",
       "last_commit": "2026-04-17T16:49:50Z",
-      "open_issues": 13,
+      "open_issues": 12,
       "owner": "beriberikix",
       "repo": "awesome-mcp-hardware",
       "stars": 61,
