@@ -15,11 +15,11 @@
             "id": 964371379,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-30T20:38:46Z",
-            "open_issues": 23,
+            "last_commit": "2026-12-02T05:12:13Z",
+            "open_issues": 24,
             "owner": "robotmcp",
             "repo": "ros-mcp-server",
-            "stars": 1542,
+            "stars": 1550,
             "topics": [
               "mcp",
               "mcp-server",
@@ -69,7 +69,7 @@
             "open_issues": 3,
             "owner": "Adancurusul",
             "repo": "embedded-debugger-mcp",
-            "stars": 226,
+            "stars": 227,
             "topics": [
               "ai-skill",
               "arm-cortex-m",
@@ -191,7 +191,7 @@
             "open_issues": 16,
             "owner": "circuit-synth",
             "repo": "kicad-sch-api",
-            "stars": 58,
+            "stars": 59,
             "topics": [
               "automation",
               "circuits",
@@ -490,7 +490,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T04:15:35.275Z",
+    "last_updated": "2026-12-03T08:53:50.279Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome list of MCP servers for interacting with hardware and the physical world.",
